@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aura IA Studio</title>
+
+<!-- FONTES -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #F5F2EF;
+    color: #111;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+.frase {
+    font-size: 18px;
+    color: #777;
+    margin-top: 15px;
+}
+
+/* SEÇÕES */
+
+.section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* BIO */
+
+.bio {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.preco {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #C6A96B;
+}
+
+/* GALERIA */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* DEPOIMENTOS */
+
+.depoimentos {
+    display: grid;
+    gap: 20px;
+}
+
+.depoimento {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 3px solid #C6A96B;
+    font-style: italic;
+}
+
+/* BOTÃO */
+
+.cta {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.btn {
+    background: #111;
+    color: #fff;
+    padding: 16px 30px;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #C6A96B;
+    color: #111;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    color: #777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aura IA Studio</h1>
+    <div class="frase">Você nunca se viu assim… até agora.</div>
+</header>
+
+<section class="section bio">
+    <p>
+        Transformo fotos comuns em imagens sofisticadas e impactantes usando inteligência artificial.
+        Cada detalhe é pensado para valorizar sua beleza, elevar sua autoestima e revelar uma versão sua que você ainda não viu.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Experiências</h2>
+    <div class="servicos">
+
+        <div class="card">
+            <h3>Essencial</h3>
+            <p>Transformação elegante e natural para realçar sua beleza.</p>
+            <div class="preco">R$ 19,90</div>
+        </div>
+
+        <div class="card">
+            <h3>Premium</h3>
+            <p>Imagem com cenário, iluminação e estilo personalizados.</p>
+            <div class="preco">R$ 39,90</div>
+        </div>
+
+        <div class="card">
+            <h3>Luxo</h3>
+            <p>Resultado sofisticado com aparência de capa de revista.</p>
+            <div class="preco">R$ 59,90</div>
+        </div>
+
+        <div class="card">
+            <h3>Pack Exclusivo</h3>
+            <p>3 versões únicas para diferentes estilos e ocasiões.</p>
+            <div class="preco">R$ 79,90</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Resultados</h2>
+    <div class="galeria">
+        <img src="https://via.placeholder.com/400x500">
+        <img src="https://via.placeholder.com/400x500">
+        <img src="https://via.placeholder.com/400x500">
+    </div>
+</section>
+
+<section class="section">
+    <h2>O que estão dizendo</h2>
+    <div class="depoimentos">
+
+        <div class="depoimento">
+            “Eu nunca me vi dessa forma… simplesmente perfeito.”
+        </div>
+
+        <div class="depoimento">
+            “Parece capa de revista, fiquei chocada com o resultado.”
+        </div>
+
+        <div class="depoimento">
+            “Minha autoestima mudou completamente depois dessas fotos.”
+        </div>
+
+    </div>
+</section>
+
+<div class="cta">
+    <a class="btn" href="https://wa.me/5599999999999" target="_blank">
+        Quero minha transformação
+    </a>
+</div>
+
+<footer>
+    © 2026 Aura IA Studio — Todos os direitos reservados
+</footer>
+
+</body>
+</html>
